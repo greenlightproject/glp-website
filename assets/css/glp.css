@@ -583,3 +583,13 @@ body.glp .btn-primary:hover { background: rgba(247,244,238,0.85); color: var(--g
 body.glp .event-past-card { padding: 2rem 2.2rem; border-radius: 22px; border: 1px solid rgba(58,114,37,0.28); margin-bottom: 2.6rem; }
 body.glp .event-past-card .event-photos { margin-bottom: 0; }
 @media (max-width: 700px) { body.glp .event-past-card { padding: 1.5rem 1.4rem; border-radius: 16px; margin-bottom: 2rem; } }
+
+/* open positions box on the application page */
+body.glp .open-roles { padding: 2rem 2.2rem; border-radius: 22px; border: 1px solid rgba(58,114,37,0.28); background: rgba(255,255,255,0.45); margin-bottom: 1.6rem; }
+body.glp .open-roles h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; color: var(--green-dark); margin: 0 0 0.8rem; }
+body.glp .open-roles h3 { font-size: 1.05rem; font-weight: 700; color: var(--green-dark); margin: 1.2rem 0 0.5rem; }
+body.glp .open-roles p { margin: 0; }
+body.glp .open-roles ul { margin: 0 0 1.2rem 1.2rem; padding: 0; }
+body.glp .open-roles li { margin-bottom: 0.4rem; }
+body.glp .open-roles-more { margin: 0 0 2.6rem; }
+@media (max-width: 700px) { body.glp .open-roles { padding: 1.5rem 1.4rem; border-radius: 16px; } }

@@ -595,3 +595,9 @@ body.glp .open-roles p.open-roles-more { margin-top: 1.2rem; font-weight: 600; }
 @media (max-width: 700px) { body.glp .open-roles { padding: 1.5rem 1.4rem; border-radius: 16px; } }
 body.glp .open-roles + .form-head { border-top: 1px solid rgba(58,114,37,0.2); padding-top: 2.6rem; }
 @media (max-width: 700px) { body.glp .open-roles + .form-head { padding-top: 2rem; } }
+
+/* next event card with poster */
+body.glp .event-card-poster { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 2.4rem; align-items: center; }
+body.glp .event-poster { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid rgba(58,114,37,0.28); }
+body.glp .event-poster img { display: block; width: 100%; height: auto; }
+@media (max-width: 800px) { body.glp .event-card-poster { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; } body.glp .event-poster { max-width: 24rem; } }

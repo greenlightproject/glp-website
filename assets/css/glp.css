@@ -601,3 +601,15 @@ body.glp .event-card-poster { display: grid; grid-template-columns: minmax(0, 1f
 body.glp .event-poster { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid rgba(58,114,37,0.28); }
 body.glp .event-poster img { display: block; width: 100%; height: auto; }
 @media (max-width: 800px) { body.glp .event-card-poster { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; } body.glp .event-poster { max-width: 24rem; } }
+body.glp .event-card-poster { margin-bottom: 2.6rem; }
+body.glp .event-card-poster + .event-past-card { margin-bottom: 0; }
+body.glp .event-card-poster .event-card-text { display: flex; flex-direction: column; justify-content: center; align-self: stretch; }
+body.glp .event-card-poster .event-label { font-size: 0.85rem; margin-bottom: 0.9rem; }
+body.glp .event-card-poster h3 { font-size: clamp(1.9rem, 3.2vw, 2.7rem); margin-bottom: 0.7rem; }
+body.glp .event-card-poster .event-sub { font-size: 1.25rem; margin-bottom: 1.1rem; }
+body.glp .event-card-poster .event-meta { font-size: 1.05rem; margin-bottom: 1.6rem; }
+body.glp .event-card-poster .event-date { font-size: 1.25rem; margin: 0 0 0.35rem; }
+body.glp .event-card-poster .event-loc { font-size: 1.1rem; line-height: 1.55; color: var(--green-dark); margin: 0 0 0.6rem; }
+body.glp .event-card-poster .event-map { margin: 0; font-size: 1rem; }
+body.glp .event-card-poster .event-map a { color: var(--green-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 800px) { body.glp .event-card-poster .event-card-text { align-self: auto; } }
